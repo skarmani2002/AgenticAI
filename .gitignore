@@ -1,0 +1,39 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+
+# Agent workspace (if these are test files)
+agent-workspace/*.txt
+agent-workspace/*.jpg
+agent-workspace/*.py
+!agent-workspace/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
